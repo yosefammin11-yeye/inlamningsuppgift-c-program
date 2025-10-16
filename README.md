@@ -1,2 +1,1 @@
-# inlamningsuppgift-c-program
-Inlamningsuppgiften C program
+Programmet är ett enkelt menybaserat C-program som låter användaren mata in, analysera och hantera en lista med mätvärden. Användaren kan lägga till nya värden, visa statistik (antal, summa, medelvärde, min, max, varians och standardavvikelse), söka efter ett specifikt värde och sortera listan i stigande eller fallande ordning. Programmet består av flera funktioner som var och en har en tydlig uppgift, vilket gör koden lättare att läsa och underhålla. Felaktig inmatning hanteras så att programmet inte kraschar, och menyerna gör det enkelt att använda.
